@@ -1,0 +1,20 @@
+Email ID
+
+kothapallisaipranathi@gmail.com
+
+2. Resume
+
+You can submit this resume (AI/ML-focused version is best suited for this role):
+Sai Pranathi Kothapalli – AI/ML Engineer Resume
+
+(Tip: This version aligns strongly with ML, APIs, distributed systems, and production deployment — perfect match for this role.)
+
+3. Why Pranathi is a good fit for this role (3rd person)
+
+Pranathi is a strong fit for this Data Scientist role due to her hands-on experience in building and deploying scalable machine learning solutions in real-world environments. She has demonstrated expertise in developing predictive models, working with large-scale datasets, and optimizing model performance using frameworks such as TensorFlow, PyTorch, and Scikit-learn.
+
+In her role at GAP Inc., she worked on large-scale computer vision and semantic retrieval systems, improving search accuracy across millions of products. She also built time-series forecasting models, showcasing her ability to handle complex data and deliver business-impacting insights. At Codegnan IT Solutions, she developed end-to-end AI pipelines, including NLP-based systems, multimodal models, and automation frameworks, along with deploying REST APIs using FastAPI.
+
+Pranathi’s strong programming skills in Python and Java, combined with her experience in distributed systems, cloud platforms (AWS, GCP), and API integration, align well with the role’s requirements. Additionally, her experience with NLP, computer vision, and LLM-based systems demonstrates her versatility across multiple domains of machine learning.
+
+Overall, her blend of technical expertise, practical implementation experience, and ability to work on production-level systems makes her a highly suitable candidate for this position.
